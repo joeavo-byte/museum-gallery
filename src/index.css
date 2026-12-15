@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap');
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: 'Google Sans', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  line-height: 24px;
+  overscroll-behavior: none;
+}
+
+button {
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+#XRButtonWrapper {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 25;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+  pointer-events: none;
+}
+
+#XRButtonWrapper > * {
+  pointer-events: auto;
+}
+
+.XRButton {
+  background: #0f172a;
+  color: #ffffff;
+  border: 2px solid #c9a86a;
+  cursor: pointer;
+  text-transform: none;
+  border-radius: 9999px;
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 500;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px 32px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.18);
+}
+
+.XRButton:hover {
+  transform: scale(1.02);
+}
+
+.museum-lobby {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.88);
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.museum-lobby-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.museum-lobby-card {
+  width: 100%;
+  max-width: 520px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.museum-lobby-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.museum-logo-badge {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #0f172a;
+  background: #f8fafc;
+  border: 1.5px solid #c9a86a;
+  border-radius: 10px;
+  padding: 8px 14px;
+}
+
+.museum-lang-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: #475569;
+}
+
+.museum-lang-select {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 0.875rem;
+  color: #0f172a;
+  background: #ffffff;
+}
+
+.museum-lobby-hero {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.museum-step-pill {
+  align-self: center;
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #0f172a;
+  background: rgba(201, 168, 106, 0.22);
+  border-radius: 8px;
+  padding: 4px 12px;
+}
+
+.museum-title {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.museum-subtitle {
+  margin: 0;
+  font-size: 1rem;
+  color: #475569;
+}
+
+.museum-lobby-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.museum-btn {
+  border-radius: 14px;
+  padding: 15px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  border: 1.5px solid transparent;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.museum-btn:active {
+  transform: scale(0.98);
+}
+
+.museum-btn-primary {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+.museum-btn-secondary {
+  background: #ffffff;
+  color: #0f172a;
+  border-color: #c9a86a;
+}
+
+.museum-footer {
+  margin: 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #64748b;
+}

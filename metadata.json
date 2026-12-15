@@ -1,0 +1,6 @@
+{
+  "name": "Atlas Spatial Museum",
+  "description": "A spatial WebXR museum gallery for inspecting scale-accurate 3D architectural landmarks and planetary models in your space.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

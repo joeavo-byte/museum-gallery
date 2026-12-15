@@ -1,0 +1,116 @@
+{
+  "facts": {
+    "eiffel-tower": {
+      "bullets": [
+        "Constructed from 18,038 puddled-iron parts joined by 2.5 million rivets.",
+        "Thermal expansion shifts its height by up to 15 cm in summer heat.",
+        "Remained the world's tallest human-made structure for 41 years."
+      ],
+      "didYouKnow": "The tower is repainted by hand every seven years using 60 tonnes of paint."
+    },
+    "great-pyramid": {
+      "bullets": [
+        "Originally stood 146.6 m tall; erosion has reduced its height to 138 m.",
+        "Built with approximately 2.3 million limestone and granite blocks.",
+        "Its four sides align with the cardinal compass points within 0.05 degrees."
+      ],
+      "didYouKnow": "It was the tallest structure on Earth for more than 3,800 years."
+    },
+    "burj-khalifa": {
+      "bullets": [
+        "Features a Y-shaped bundled-tube core stepping back in 27 spiral tiers.",
+        "Contains 163 habitable floors and 24,348 reflective glass cladding panels.",
+        "Its spire sways up to 1.5 m gently in high-altitude desert winds."
+      ],
+      "didYouKnow": "On a clear day, the spire is visible from nearly 95 kilometers away."
+    },
+    "colosseum": {
+      "bullets": [
+        "Elliptical amphitheatre measuring 189 m by 156 m across its outer travertine wall.",
+        "Seated up to 65,000 spectators across three stacked arched arcades.",
+        "The hypogeum beneath the arena held lifts, trapdoors, and animal cages."
+      ],
+      "didYouKnow": "A retractable canvas awning called the velarium shaded spectators from the Roman sun."
+    },
+    "taj-mahal": {
+      "bullets": [
+        "Symmetrical white Makrana marble mausoleum crowned by a 35 m central onion dome.",
+        "Four 40 m minarets tilt slightly outward to protect the tomb during earthquakes.",
+        "Inlaid with 28 types of semi-precious stones using pietra dura craftsmanship."
+      ],
+      "didYouKnow": "The marble subtly shifts hue from soft pink at dawn to warm gold under moonlight."
+    },
+    "sun": {
+      "bullets": [
+        "Contains 99.86% of the entire mass of our Solar System.",
+        "Core nuclear fusion converts 600 million tonnes of hydrogen into helium every second.",
+        "Its diameter of 1,392,700 km is 109 times wider than Earth."
+      ],
+      "didYouKnow": "Light takes roughly 8 minutes and 20 seconds to travel from the Sun to Earth."
+    },
+    "mercury": {
+      "bullets": [
+        "Smallest major planet with a 4,879 km diameter and dense iron core.",
+        "Orbits the Sun in just 88 Earth days at 47 km/s.",
+        "Surface temperatures swing from -180 °C at night to 430 °C in daylight."
+      ],
+      "didYouKnow": "Despite its proximity to the Sun, permanently shadowed polar craters hold water ice."
+    },
+    "venus": {
+      "bullets": [
+        "Nearly Earth-sized at 12,104 km across, shrouded in sulfuric acid clouds.",
+        "Runaway greenhouse atmosphere keeps surface temperatures near 465 °C.",
+        "Rotates backwards (retrograde) so slowly that a day exceeds its year."
+      ],
+      "didYouKnow": "Venus is the hottest planet in the Solar System, even hotter than Mercury."
+    },
+    "earth": {
+      "bullets": [
+        "Diameter of 12,742 km with 71% of the surface covered in liquid water.",
+        "Tilted 23.44 degrees, creating stable seasonal cycles.",
+        "Stabilized by the Moon, whose diameter is 27% of Earth's."
+      ],
+      "didYouKnow": "Earth's magnetosphere deflects charged solar wind particles at 400 km/s."
+    },
+    "mars": {
+      "bullets": [
+        "Half Earth's width at 6,779 km with iron-oxide dust giving its rust color.",
+        "Home to Olympus Mons, a volcano three times taller than Mount Everest.",
+        "Valles Marineris canyon stretches over 4,000 km along its equator."
+      ],
+      "didYouKnow": "A Martian day (sol) is 24 hours and 37 minutes—remarkably close to Earth's."
+    },
+    "jupiter": {
+      "bullets": [
+        "Largest planet at 139,820 km wide—nearly 11 times Earth's diameter.",
+        "Spins once every 9 hours 55 minutes, flattening its poles visibly.",
+        "The Great Red Spot is a centuries-old storm wider than Earth."
+      ],
+      "didYouKnow": "Over 1,300 Earths could fit inside Jupiter's volume."
+    },
+    "saturn": {
+      "bullets": [
+        "Gas giant measuring 116,460 km across with a 26.73-degree axial tilt.",
+        "Its rings span 282,000 km wide yet average only 10 to 30 meters thick.",
+        "Lowest average density of any planet—lighter than liquid water."
+      ],
+      "didYouKnow": "A persistent six-sided hexagonal jet stream swirls around Saturn's north pole."
+    },
+    "uranus": {
+      "bullets": [
+        "Ice giant 50,724 km wide colored pale cyan by atmospheric methane.",
+        "Rotates nearly on its side with a 97.77-degree axial tilt.",
+        "Surrounded by 13 faint dark rings and 28 known moons."
+      ],
+      "didYouKnow": "Each pole on Uranus experiences 42 continuous years of sunlight followed by 42 years of winter."
+    },
+    "neptune": {
+      "bullets": [
+        "Outermost major planet at 49,244 km across and 30.1 AU from the Sun.",
+        "Sustains supersonic winds reaching 2,100 km/h.",
+        "Takes 164.8 Earth years to complete a single orbit."
+      ],
+      "didYouKnow": "Neptune was the first planet predicted by mathematics before being seen in a telescope in 1846."
+    }
+  }
+}

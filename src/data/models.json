@@ -1,0 +1,169 @@
+{
+  "version": "1.0.0",
+  "models": [
+    {
+      "id": "eiffel-tower",
+      "category": "landmark",
+      "name": "Eiffel Tower",
+      "location": "Paris, France",
+      "year": "1889",
+      "realHeightMeters": 330,
+      "realWidthMeters": 125,
+      "realDepthMeters": 125,
+      "glbPath": "/models/eiffel-tower.glb",
+      "placeholderColor": "#C9A86A",
+      "subtitle": "330m · Paris, 1889"
+    },
+    {
+      "id": "great-pyramid",
+      "category": "landmark",
+      "name": "Great Pyramid of Giza",
+      "location": "Giza, Egypt",
+      "year": "2560 BC",
+      "realHeightMeters": 138,
+      "realWidthMeters": 230,
+      "realDepthMeters": 230,
+      "glbPath": "/models/great-pyramid.glb",
+      "placeholderColor": "#D4B483",
+      "subtitle": "138m · Egypt, 2560 BC"
+    },
+    {
+      "id": "burj-khalifa",
+      "category": "landmark",
+      "name": "Burj Khalifa",
+      "location": "Dubai, UAE",
+      "year": "2010",
+      "realHeightMeters": 828,
+      "realWidthMeters": 155,
+      "realDepthMeters": 155,
+      "glbPath": "/models/burj-khalifa.glb",
+      "placeholderColor": "#64748B",
+      "subtitle": "828m · Dubai, 2010"
+    },
+    {
+      "id": "colosseum",
+      "category": "landmark",
+      "name": "Colosseum",
+      "location": "Rome, Italy",
+      "year": "80 AD",
+      "realHeightMeters": 48,
+      "realWidthMeters": 189,
+      "realDepthMeters": 156,
+      "glbPath": "/models/colosseum.glb",
+      "placeholderColor": "#C8A97E",
+      "subtitle": "48m · Rome, 80 AD"
+    },
+    {
+      "id": "taj-mahal",
+      "category": "landmark",
+      "name": "Taj Mahal",
+      "location": "Agra, India",
+      "year": "1653",
+      "realHeightMeters": 73,
+      "realWidthMeters": 57,
+      "realDepthMeters": 57,
+      "glbPath": "/models/taj-mahal.glb",
+      "placeholderColor": "#E2E8F0",
+      "subtitle": "73m · India, 1653"
+    },
+    {
+      "id": "sun",
+      "category": "planet",
+      "name": "Sun",
+      "location": "Solar System Center",
+      "year": "4.6B years",
+      "realDiameterKm": 1392700,
+      "glbPath": "/models/sun.glb",
+      "placeholderColor": "#F59E0B",
+      "subtitle": "1,392,700 km · G-type Star"
+    },
+    {
+      "id": "mercury",
+      "category": "planet",
+      "name": "Mercury",
+      "location": "0.39 AU",
+      "year": "Ancient",
+      "realDiameterKm": 4879,
+      "glbPath": "/models/mercury.glb",
+      "placeholderColor": "#94A3B8",
+      "subtitle": "4,879 km · Terrestrial"
+    },
+    {
+      "id": "venus",
+      "category": "planet",
+      "name": "Venus",
+      "location": "0.72 AU",
+      "year": "Ancient",
+      "realDiameterKm": 12104,
+      "glbPath": "/models/venus.glb",
+      "placeholderColor": "#EAB308",
+      "subtitle": "12,104 km · Terrestrial"
+    },
+    {
+      "id": "earth",
+      "category": "planet",
+      "name": "Earth",
+      "location": "1.00 AU",
+      "year": "4.5B years",
+      "realDiameterKm": 12742,
+      "glbPath": "/models/earth.glb",
+      "placeholderColor": "#3B82F6",
+      "subtitle": "12,742 km · Biosphere"
+    },
+    {
+      "id": "mars",
+      "category": "planet",
+      "name": "Mars",
+      "location": "1.52 AU",
+      "year": "Ancient",
+      "realDiameterKm": 6779,
+      "glbPath": "/models/mars.glb",
+      "placeholderColor": "#EF4444",
+      "subtitle": "6,779 km · Red Planet"
+    },
+    {
+      "id": "jupiter",
+      "category": "planet",
+      "name": "Jupiter",
+      "location": "5.20 AU",
+      "year": "Ancient",
+      "realDiameterKm": 139820,
+      "glbPath": "/models/jupiter.glb",
+      "placeholderColor": "#D97706",
+      "subtitle": "139,820 km · Gas Giant"
+    },
+    {
+      "id": "saturn",
+      "category": "planet",
+      "name": "Saturn",
+      "location": "9.58 AU",
+      "year": "Ancient",
+      "realDiameterKm": 116460,
+      "glbPath": "/models/saturn.glb",
+      "placeholderColor": "#E6C78A",
+      "subtitle": "116,460 km · Ringed Giant"
+    },
+    {
+      "id": "uranus",
+      "category": "planet",
+      "name": "Uranus",
+      "location": "19.2 AU",
+      "year": "1781",
+      "realDiameterKm": 50724,
+      "glbPath": "/models/uranus.glb",
+      "placeholderColor": "#38BDF8",
+      "subtitle": "50,724 km · Ice Giant"
+    },
+    {
+      "id": "neptune",
+      "category": "planet",
+      "name": "Neptune",
+      "location": "30.1 AU",
+      "year": "1846",
+      "realDiameterKm": 49244,
+      "glbPath": "/models/neptune.glb",
+      "placeholderColor": "#2563EB",
+      "subtitle": "49,244 km · Ice Giant"
+    }
+  ]
+}
